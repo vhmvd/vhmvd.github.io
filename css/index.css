@@ -50,6 +50,19 @@ body {
   text-align: justify;
 }
 
+.intro p + p {
+  padding-top: 0;
+}
+
+.intro .links {
+  text-align: center;
+  padding-bottom: 90px;
+}
+
+.intro .links a {
+  color: aqua;
+}
+
 .footer {
   color: #BF0060;
   background-color: brown;
